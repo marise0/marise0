@@ -15,7 +15,7 @@ I have a B.Sc. in Bioinformatics from Lebanese American University, Lebanon.
 
 
 **Bioinformatics interests:**  
- `data science`, `computational genomics`, `Algorithm Development & Machine Learning`, `Medical Bioinformatics`.
+ `data science`, `computational genomics`, `Algorithm Development & Machine Learning`, `Medical Bioinformatics`, `Precision Medicine`.
 
  **Technical:**  
  `Python packaging`, `R data analysis`
