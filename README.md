@@ -1,3 +1,6 @@
+![Welcome, binary DNA double helix](./dna-helix%20(1).svg)
+
+
 <p align="center">
   <strong>☕ Here to serve you scripts and biological tea</strong>
 </p>
