@@ -1,4 +1,6 @@
-![Welcome, binary DNA double helix](./dna-helix%20(1).svg)
+
+
+![Welcome, binary DNA double helix](./dna-helix-transparent.svg)
 
 
 <p align="center">
